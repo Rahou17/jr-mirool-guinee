@@ -1,79 +1,375 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>JR MIROOL GUINÉE | Football Academy</title>
-<meta name="description" content="JR MIROOL GUINÉE Football Academy – Developing talent, building character and creating opportunities.">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#071426;color:white}
-header{padding:24px 8%;display:flex;justify-content:space-between;align-items:center;background:#06101e}
-.logo{color:#e8bd54;font-weight:bold;font-size:21px}
-nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
-.hero{min-height:570px;padding:110px 8%;display:flex;align-items:center;background:linear-gradient(90deg,#06101ef2,#06101e80),url('https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&fit=crop&w=1800&q=85') center/cover}
-.hero-content{max-width:680px}
-.tag{color:#e8bd54;letter-spacing:4px;font-weight:bold}
-h1{font-size:clamp(38px,7vw,72px);line-height:1.08;margin:22px 0}
-h1 span{color:#e8bd54}
-.hero p{font-size:18px;line-height:1.7;color:#e0e5ed}
-.btn{display:inline-block;margin-top:30px;background:#d9ad47;color:#071426;padding:15px 25px;text-decoration:none;font-weight:bold;border-radius:4px}
-section{padding:75px 8%;text-align:center}
-h2{font-size:34px;margin-bottom:20px}
-.gold{color:#e8bd54}
-section p{color:#c3ccda;line-height:1.8;max-width:750px;margin:auto}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px;margin-top:35px}
-.card{background:#10233b;padding:32px 22px;border-radius:8px;border-bottom:3px solid #d9ad47}
-.card h3{margin-bottom:15px;color:#e8bd54}
-footer{padding:30px;text-align:center;background:#040b15;color:#aab5c5}
-@media(max-width:600px){nav{display:none}.hero{padding-top:80px;padding-bottom:80px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JR MIROOL GUINÉE - Football Academy. Formation, discipline, talent et avenir.">
+  <title>JR MIROOL GUINÉE | Football Academy</title>
+  <style>
+    :root {
+      --orange: #F47721;
+      --dark: #171717;
+      --white: #ffffff;
+      --light: #f7f7f7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, sans-serif;
+      color: var(--dark);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--dark);
+      color: white;
+      padding: 16px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    .logo { font-size: 23px; font-weight: 900; }
+    .logo span { color: var(--orange); }
+    nav { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; }
+    nav a { color: white; text-decoration: none; font-size: 14px; }
+    nav a:hover { color: var(--orange); }
+    select {
+      padding: 8px;
+      border-radius: 5px;
+      border: 1px solid #ddd;
+    }
+    .hero {
+      min-height: 570px;
+      background: linear-gradient(90deg, rgba(0,0,0,.85), rgba(0,0,0,.3)),
+        url("https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=1800&q=85") center/cover;
+      display: flex;
+      align-items: center;
+      padding: 70px 8%;
+      color: white;
+    }
+    .hero-content { max-width: 700px; }
+    .hero h1 { font-size: clamp(38px, 7vw, 68px); line-height: 1.08; margin-bottom: 20px; }
+    .hero h1 span { color: var(--orange); }
+    .hero p { font-size: 19px; margin-bottom: 30px; }
+    .btn {
+      display: inline-block;
+      background: var(--orange);
+      color: white;
+      padding: 13px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+    }
+    .btn:hover { background: #d95f10; }
+    section { padding: 75px 8%; }
+    .section-title { text-align: center; margin-bottom: 40px; }
+    .section-title h2 { font-size: 34px; }
+    .section-title span { color: var(--orange); }
+    .section-title p { color: #666; margin-top: 8px; }
+    .about { background: var(--light); }
+    .about-content {
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+      font-size: 18px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
+    .card {
+      background: white;
+      padding: 28px;
+      border-radius: 10px;
+      box-shadow: 0 5px 22px rgba(0,0,0,.08);
+      border-bottom: 4px solid var(--orange);
+    }
+    .card h3 { margin-bottom: 12px; color: var(--orange); }
+    .programs { background: var(--light); }
+    .register {
+      background: var(--dark);
+      color: white;
+      text-align: center;
+    }
+    .register p { margin: 12px auto 25px; max-width: 650px; }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 25px;
+      max-width: 850px;
+      margin: auto;
+    }
+    .contact-box {
+      background: var(--light);
+      padding: 25px;
+      border-radius: 8px;
+      text-align: center;
+    }
+    .contact-box h3 { color: var(--orange); margin-bottom: 8px; }
+    footer {
+      background: #101010;
+      color: white;
+      text-align: center;
+      padding: 25px 10px;
+    }
+    footer span { color: var(--orange); }
+    [dir="rtl"] { text-align: right; }
+    [dir="rtl"] nav { flex-direction: row-reverse; }
+    @media(max-width: 700px) {
+      header { justify-content: center; }
+      nav { justify-content: center; gap: 12px; }
+      .hero { min-height: 480px; }
+      section { padding: 55px 6%; }
+    }
+  </style>
 </head>
 <body>
+
 <header>
-<div class="logo">JR MIROOL GUINÉE</div>
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About Us</a>
-<a href="#academy">Academy</a>
-<a href="#contact">Contact</a>
-</nav>
+  <div class="logo">JR <span>MIROOL</span> GUINÉE</div>
+  <nav>
+    <a href="#home" data-i18n="navHome">Accueil</a>
+    <a href="#about" data-i18n="navAbout">À propos</a>
+    <a href="#academy" data-i18n="navAcademy">Académie</a>
+    <a href="#programs" data-i18n="navPrograms">Programmes</a>
+    <a href="#contact" data-i18n="navContact">Contact</a>
+    <select id="language" aria-label="Choose language">
+      <option value="fr">Français</option>
+      <option value="de">Deutsch</option>
+      <option value="en">English</option>
+      <option value="ar">العربية</option>
+      <option value="es">Español</option>
+    </select>
+  </nav>
 </header>
 
 <main>
-<div class="hero" id="home">
-<div class="hero-content">
-<div class="tag">GUINEA • FOOTBALL ACADEMY</div>
-<h1>BUILDING THE <span>STARS</span> OF TOMORROW.</h1>
-<p>Developing Talent. Building Character. Creating Opportunities. We believe every young player deserves a chance to shine.</p>
-<a class="btn" href="#contact">JOIN OUR ACADEMY</a>
-</div>
-</div>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1 data-i18n="heroTitle">LE FUTUR DU FOOTBALL <span>COMMENCE ICI</span></h1>
+      <p data-i18n="heroText">Former les talents d'aujourd'hui. Construire les champions de demain.</p>
+      <a class="btn" href="#register" data-i18n="heroButton">Rejoindre l'académie</a>
+    </div>
+  </section>
 
-<section id="about">
-<h2>WELCOME TO <span class="gold">JR MIROOL GUINÉE</span></h2>
-<p>We are building a football academy dedicated to discovering young talents, developing football skills and creating opportunities for the next generation of Guinean football players.</p>
-</section>
+  <section class="about" id="about">
+    <div class="section-title">
+      <h2 data-i18n="aboutTitle">À PROPOS DE <span>NOUS</span></h2>
+      <p data-i18n="aboutSubtitle">Une passion. Une vision. Un avenir.</p>
+    </div>
+    <div class="about-content">
+      <p data-i18n="aboutText">
+        JR MIROOL GUINÉE est un projet de formation footballistique
+        dédié au développement des jeunes talents. Notre ambition est
+        d'accompagner les jeunes joueurs grâce à l'entraînement,
+        la discipline, l'éducation et l'esprit d'équipe.
+      </p>
+    </div>
+  </section>
 
-<section id="academy">
-<h2>OUR <span class="gold">ACADEMY</span></h2>
-<div class="cards">
-<div class="card"><h3>Football Training</h3><p>Developing technical skills, fitness and tactical understanding.</p></div>
-<div class="card"><h3>Young Talents</h3><p>Discovering and supporting the next generation of football players.</p></div>
-<div class="card"><h3>Character Building</h3><p>Promoting discipline, teamwork, respect and responsibility.</p></div>
-</div>
-</section>
+  <section id="academy">
+    <div class="section-title">
+      <h2 data-i18n="academyTitle">NOTRE <span>ACADÉMIE</span></h2>
+      <p data-i18n="academySubtitle">Plus qu'un club, une école de vie.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <h3 data-i18n="card1Title">Formation</h3>
+        <p data-i18n="card1Text">Développer les compétences techniques et tactiques de chaque joueur.</p>
+      </article>
+      <article class="card">
+        <h3 data-i18n="card2Title">Discipline</h3>
+        <p data-i18n="card2Text">Apprendre le respect, la responsabilité et le travail.</p>
+      </article>
+      <article class="card">
+        <h3 data-i18n="card3Title">Talent</h3>
+        <p data-i18n="card3Text">Identifier et accompagner les jeunes talents vers leur potentiel.</p>
+      </article>
+    </div>
+  </section>
 
-<section id="contact">
-<h2>JOIN <span class="gold">OUR JOURNEY</span></h2>
-<p>Are you a young football talent, a parent or a potential partner? Contact JR MIROOL GUINÉE Football Academy.</p>
-<a class="btn" href="mailto:info@jrmiroolguinee.com">CONTACT US</a>
-</section>
+  <section class="programs" id="programs">
+    <div class="section-title">
+      <h2 data-i18n="programTitle">NOS <span>PROGRAMMES</span></h2>
+      <p data-i18n="programSubtitle">Un parcours adapté à chaque jeune joueur.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <h3 data-i18n="program1Title">Initiation</h3>
+        <p data-i18n="program1Text">Découvrir le football et apprendre les bases du jeu.</p>
+      </article>
+      <article class="card">
+        <h3 data-i18n="program2Title">Développement</h3>
+        <p data-i18n="program2Text">Améliorer la technique, la condition physique et la compréhension du jeu.</p>
+      </article>
+      <article class="card">
+        <h3 data-i18n="program3Title">Performance</h3>
+        <p data-i18n="program3Text">Préparer les joueurs motivés à relever de nouveaux défis.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="register" id="register">
+    <div class="section-title">
+      <h2 data-i18n="registerTitle">REJOIGNEZ <span>NOTRE ACADÉMIE</span></h2>
+    </div>
+    <p data-i18n="registerText">Vous souhaitez inscrire votre enfant ou obtenir des informations sur les inscriptions ? Contactez notre équipe.</p>
+    <a class="btn" href="#contact" data-i18n="registerButton">Nous contacter</a>
+  </section>
+
+  <section id="contact">
+    <div class="section-title">
+      <h2 data-i18n="contactTitle">CONTACTEZ-<span>NOUS</span></h2>
+      <p data-i18n="contactSubtitle">Nous sommes à votre écoute.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-box">
+        <h3 data-i18n="locationTitle">Localisation</h3>
+        <p>Guinée</p>
+      </div>
+      <div class="contact-box">
+        <h3 data-i18n="emailTitle">E-mail</h3>
+        <p>Contactez-nous pour plus d'informations.</p>
+      </div>
+      <div class="contact-box">
+        <h3 data-i18n="socialTitle">Réseaux sociaux</h3>
+        <p>JR MIROOL GUINÉE</p>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
-<p>© 2026 JR MIROOL GUINÉE Football Academy. All rights reserved.</p>
+  <p>© <span id="year"></span> JR <span>MIROOL GUINÉE</span>. <span data-i18n="footer">Tous droits réservés.</span></p>
+  <p data-i18n="motto">Discipline • Travail • Excellence</p>
 </footer>
+
+<script>
+const translations = {
+  fr: {
+    navHome:"Accueil",navAbout:"À propos",navAcademy:"Académie",navPrograms:"Programmes",navContact:"Contact",
+    heroTitle:'LE FUTUR DU FOOTBALL <span>COMMENCE ICI</span>',
+    heroText:"Former les talents d'aujourd'hui. Construire les champions de demain.",
+    heroButton:"Rejoindre l'académie",aboutTitle:'À PROPOS DE <span>NOUS</span>',
+    aboutSubtitle:"Une passion. Une vision. Un avenir.",
+    aboutText:"JR MIROOL GUINÉE est un projet de formation footballistique dédié au développement des jeunes talents. Notre ambition est d'accompagner les jeunes joueurs grâce à l'entraînement, la discipline, l'éducation et l'esprit d'équipe.",
+    academyTitle:'NOTRE <span>ACADÉMIE</span>',academySubtitle:"Plus qu'un club, une école de vie.",
+    card1Title:"Formation",card1Text:"Développer les compétences techniques et tactiques de chaque joueur.",
+    card2Title:"Discipline",card2Text:"Apprendre le respect, la responsabilité et le travail.",
+    card3Title:"Talent",card3Text:"Identifier et accompagner les jeunes talents vers leur potentiel.",
+    programTitle:'NOS <span>PROGRAMMES</span>',programSubtitle:"Un parcours adapté à chaque jeune joueur.",
+    program1Title:"Initiation",program1Text:"Découvrir le football et apprendre les bases du jeu.",
+    program2Title:"Développement",program2Text:"Améliorer la technique, la condition physique et la compréhension du jeu.",
+    program3Title:"Performance",program3Text:"Préparer les joueurs motivés à relever de nouveaux défis.",
+    registerTitle:'REJOIGNEZ <span>NOTRE ACADÉMIE</span>',
+    registerText:"Vous souhaitez inscrire votre enfant ou obtenir des informations sur les inscriptions ? Contactez notre équipe.",
+    registerButton:"Nous contacter",contactTitle:'CONTACTEZ-<span>NOUS</span>',
+    contactSubtitle:"Nous sommes à votre écoute.",locationTitle:"Localisation",emailTitle:"E-mail",
+    socialTitle:"Réseaux sociaux",footer:"Tous droits réservés.",motto:"Discipline • Travail • Excellence"
+  },
+  de: {
+    navHome:"Startseite",navAbout:"Über uns",navAcademy:"Akademie",navPrograms:"Programme",navContact:"Kontakt",
+    heroTitle:'DIE ZUKUNFT DES FUSSBALLS <span>BEGINNT HIER</span>',
+    heroText:"Talente von heute fördern. Champions von morgen aufbauen.",
+    heroButton:"Akademie beitreten",aboutTitle:'ÜBER <span>UNS</span>',
+    aboutSubtitle:"Eine Leidenschaft. Eine Vision. Eine Zukunft.",
+    aboutText:"JR MIROOL GUINÉE ist ein Fußball-Ausbildungsprojekt zur Förderung junger Talente. Wir begleiten junge Spieler durch Training, Disziplin, Bildung und Teamgeist.",
+    academyTitle:'UNSERE <span>AKADEMIE</span>',academySubtitle:"Mehr als ein Verein – eine Schule fürs Leben.",
+    card1Title:"Ausbildung",card1Text:"Technische und taktische Fähigkeiten jedes Spielers entwickeln.",
+    card2Title:"Disziplin",card2Text:"Respekt, Verantwortung und Einsatz lernen.",
+    card3Title:"Talent",card3Text:"Junge Talente entdecken und auf ihrem Weg begleiten.",
+    programTitle:'UNSERE <span>PROGRAMME</span>',programSubtitle:"Ein passender Weg für jeden jungen Spieler.",
+    program1Title:"Grundlagen",program1Text:"Fußball entdecken und die Grundlagen lernen.",
+    program2Title:"Entwicklung",program2Text:"Technik, Fitness und Spielverständnis verbessern.",
+    program3Title:"Leistung",program3Text:"Motivierte Spieler auf neue Herausforderungen vorbereiten.",
+    registerTitle:'WERDE TEIL <span>UNSERER AKADEMIE</span>',
+    registerText:"Möchtest du dein Kind anmelden oder Informationen zur Anmeldung erhalten? Kontaktiere unser Team.",
+    registerButton:"Kontakt aufnehmen",contactTitle:'KONTAKTIERE <span>UNS</span>',
+    contactSubtitle:"Wir sind gerne für dich da.",locationTitle:"Standort",emailTitle:"E-Mail",
+    socialTitle:"Soziale Medien",footer:"Alle Rechte vorbehalten.",motto:"Disziplin • Arbeit • Exzellenz"
+  },
+  en: {
+    navHome:"Home",navAbout:"About",navAcademy:"Academy",navPrograms:"Programs",navContact:"Contact",
+    heroTitle:'THE FUTURE OF FOOTBALL <span>STARTS HERE</span>',
+    heroText:"Developing today's talent. Building tomorrow's champions.",
+    heroButton:"Join the academy",aboutTitle:'ABOUT <span>US</span>',
+    aboutSubtitle:"One passion. One vision. One future.",
+    aboutText:"JR MIROOL GUINÉE is a football development project dedicated to nurturing young talent through training, discipline, education and teamwork.",
+    academyTitle:'OUR <span>ACADEMY</span>',academySubtitle:"More than a club, a school for life.",
+    card1Title:"Training",card1Text:"Develop every player's technical and tactical skills.",
+    card2Title:"Discipline",card2Text:"Learn respect, responsibility and hard work.",
+    card3Title:"Talent",card3Text:"Identify and guide young talents towards their potential.",
+    programTitle:'OUR <span>PROGRAMS</span>',programSubtitle:"A pathway for every young player.",
+    program1Title:"Introduction",program1Text:"Discover football and learn the basics of the game.",
+    program2Title:"Development",program2Text:"Improve technique, fitness and understanding of the game.",
+    program3Title:"Performance",program3Text:"Prepare motivated players for new challenges.",
+    registerTitle:'JOIN <span>OUR ACADEMY</span>',
+    registerText:"Would you like to register your child or learn more about registration? Contact our team.",
+    registerButton:"Contact us",contactTitle:'CONTACT <span>US</span>',
+    contactSubtitle:"We are here to help.",locationTitle:"Location",emailTitle:"Email",
+    socialTitle:"Social media",footer:"All rights reserved.",motto:"Discipline • Hard Work • Excellence"
+  },
+  es: {
+    navHome:"Inicio",navAbout:"Nosotros",navAcademy:"Academia",navPrograms:"Programas",navContact:"Contacto",
+    heroTitle:'EL FUTURO DEL FÚTBOL <span>COMIENZA AQUÍ</span>',
+    heroText:"Formar el talento de hoy. Construir los campeones del mañana.",
+    heroButton:"Únete a la academia",aboutTitle:'SOBRE <span>NOSOTROS</span>',
+    aboutSubtitle:"Una pasión. Una visión. Un futuro.",
+    aboutText:"JR MIROOL GUINÉE es un proyecto de formación futbolística dedicado al desarrollo de jóvenes talentos mediante entrenamiento, disciplina, educación y trabajo en equipo.",
+    academyTitle:'NUESTRA <span>ACADEMIA</span>',academySubtitle:"Más que un club, una escuela de vida.",
+    card1Title:"Formación",card1Text:"Desarrollar las habilidades técnicas y tácticas de cada jugador.",
+    card2Title:"Disciplina",card2Text:"Aprender respeto, responsabilidad y esfuerzo.",
+    card3Title:"Talento",card3Text:"Identificar y acompañar a los jóvenes talentos.",
+    programTitle:'NUESTROS <span>PROGRAMAS</span>',programSubtitle:"Un camino adecuado para cada joven jugador.",
+    program1Title:"Iniciación",program1Text:"Descubrir el fútbol y aprender sus fundamentos.",
+    program2Title:"Desarrollo",program2Text:"Mejorar la técnica, la condición física y el juego.",
+    program3Title:"Rendimiento",program3Text:"Preparar a los jugadores motivados para nuevos desafíos.",
+    registerTitle:'ÚNETE A <span>NUESTRA ACADEMIA</span>',
+    registerText:"¿Quieres inscribir a tu hijo o recibir información? Contacta con nuestro equipo.",
+    registerButton:"Contáctanos",contactTitle:'CONTÁCTA<span>NOS</span>',
+    contactSubtitle:"Estamos aquí para ayudarte.",locationTitle:"Ubicación",emailTitle:"Correo electrónico",
+    socialTitle:"Redes sociales",footer:"Todos los derechos reservados.",motto:"Disciplina • Trabajo • Excelencia"
+  },
+  ar: {
+    navHome:"الرئيسية",navAbout:"من نحن",navAcademy:"الأكاديمية",navPrograms:"البرامج",navContact:"اتصل بنا",
+    heroTitle:'مستقبل كرة القدم <span>يبدأ هنا</span>',
+    heroText:"نطور مواهب اليوم ونبني أبطال الغد.",
+    heroButton:"انضم إلى الأكاديمية",aboutTitle:'من <span>نحن</span>',
+    aboutSubtitle:"شغف. رؤية. مستقبل.",
+    aboutText:"JR MIROOL GUINÉE مشروع لتطوير كرة القدم ورعاية المواهب الشابة من خلال التدريب والانضباط والتعليم والعمل الجماعي.",
+    academyTitle:'<span>أكاديميتنا</span>',academySubtitle:"أكثر من نادٍ، إنها مدرسة للحياة.",
+    card1Title:"التدريب",card1Text:"تطوير المهارات الفنية والتكتيكية لكل لاعب.",
+    card2Title:"الانضباط",card2Text:"تعلم الاحترام والمسؤولية والعمل الجاد.",
+    card3Title:"الموهبة",card3Text:"اكتشاف المواهب الشابة ومرافقتها.",
+    programTitle:'<span>برامجنا</span>',programSubtitle:"مسار مناسب لكل لاعب شاب.",
+    program1Title:"البداية",program1Text:"اكتشاف كرة القدم وتعلم أساسيات اللعبة.",
+    program2Title:"التطوير",program2Text:"تحسين المهارات واللياقة وفهم اللعبة.",
+    program3Title:"الأداء",program3Text:"إعداد اللاعبين الطموحين لتحديات جديدة.",
+    registerTitle:'انضم إلى <span>أكاديميتنا</span>',
+    registerText:"هل ترغب في تسجيل طفلك أو معرفة المزيد عن التسجيل؟ تواصل مع فريقنا.",
+    registerButton:"اتصل بنا",contactTitle:'<span>اتصل بنا</span>',
+    contactSubtitle:"نحن هنا لمساعدتك.",locationTitle:"الموقع",emailTitle:"البريد الإلكتروني",
+    socialTitle:"وسائل التواصل",footer:"جميع الحقوق محفوظة.",motto:"الانضباط • العمل • التميز"
+  }
+};
+
+function setLanguage(lang) {
+  const t = translations[lang] || translations.fr;
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const key = el.dataset.i18n;
+    if (t[key]) el.innerHTML = t[key];
+  });
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+}
+document.getElementById("language").addEventListener("change", e => setLanguage(e.target.value));
+document.getElementById("year").textContent = new Date().getFullYear();
+setLanguage("fr");
+</script>
 </body>
 </html>
