@@ -26,6 +26,8 @@
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     :focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+    .skip-link { position: fixed; left: 16px; top: 16px; transform: translateY(-160%); background: #fff; color: #171717; padding: 12px 16px; border-radius: 5px; font-weight: bold; z-index: 1000; text-decoration: none; box-shadow: 0 4px 16px rgba(0,0,0,.2); }
+    .skip-link:focus { transform: translateY(0); }
     a, button, select, input, textarea { -webkit-tap-highlight-color: transparent; }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -186,7 +188,7 @@
 </head>
 <body>
 
-<a href="#home" class="skip-link" style="position:absolute;left:-9999px;top:auto;background:#fff;color:#171717;padding:10px;z-index:100;">Skip to content</a>
+<a href="#main-content" class="skip-link">Skip to content</a>
 <header>
   <div class="logo">JR <span>MIROOL</span> GUINÉE</div>
   <nav aria-label="Main navigation">
