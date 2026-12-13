@@ -32,6 +32,7 @@
     }
     .logo { font-size: 23px; font-weight: 900; }
     .logo span { color: var(--orange); }
+    header { position: sticky; top: 0; z-index: 50; box-shadow: 0 3px 16px rgba(0,0,0,.18); }
     nav { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; }
     nav a { color: white; text-decoration: none; font-size: 14px; }
     nav a:hover { color: var(--orange); }
@@ -70,7 +71,23 @@
     .section-title h2 { font-size: 34px; }
     .section-title span { color: var(--orange); }
     .section-title p { color: #666; margin-top: 8px; }
+
     .about { background: var(--light); }
+    .values-section { background:#171717; color:white; }
+    .values-section .section-title p { color:#d0d0d0; }
+    .values-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:22px; }
+    .value-card { min-height:285px; position:relative; overflow:hidden; border-radius:12px; display:flex; align-items:flex-end; padding:24px; background-size:cover; background-position:center; isolation:isolate; }
+    .value-card::before { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(0deg,rgba(0,0,0,.88),rgba(0,0,0,.08)); transition:background .25s ease; }
+    .value-card:hover::before { background:linear-gradient(0deg,rgba(0,0,0,.92),rgba(244,119,33,.2)); }
+    .value-card h3 { color:#fff; font-size:23px; margin-bottom:7px; }
+    .value-card p { color:#f2f2f2; font-size:14px; }
+    .value-number { color:var(--orange); font-size:13px; font-weight:900; letter-spacing:2px; margin-bottom:7px; }
+    .section-title h2::after { content:""; display:block; width:54px; height:4px; background:var(--orange); margin:13px auto 0; border-radius:3px; }
+    .card { transition:transform .22s ease, box-shadow .22s ease; }
+    .card:hover { transform:translateY(-6px); box-shadow:0 12px 28px rgba(0,0,0,.13); }
+    .btn { transition:transform .2s ease, background .2s ease; }
+    .btn:hover { transform:translateY(-2px); }
+
     .about-content {
       max-width: 900px;
       margin: auto;
@@ -137,6 +154,7 @@
     <a href="#about" data-i18n="navAbout">À propos</a>
     <a href="#academy" data-i18n="navAcademy">Académie</a>
     <a href="#programs" data-i18n="navPrograms">Programmes</a>
+    <a href="#values" data-i18n="navValues">Valeurs</a>
     <a href="#contact" data-i18n="navContact">Contact</a>
     <select id="language" aria-label="Choose language">
       <option value="fr">Français</option>
@@ -210,6 +228,25 @@
       <article class="card">
         <h3 data-i18n="program3Title">Performance</h3>
         <p data-i18n="program3Text">Préparer les joueurs motivés à relever de nouveaux défis.</p>
+      </article>
+    </div>
+  </section>
+
+
+  <section class="values-section" id="values">
+    <div class="section-title">
+      <h2 data-i18n="valuesTitle">NOS <span>VALEURS</span></h2>
+      <p data-i18n="valuesSubtitle">Les principes qui guident chaque étape du parcours.</p>
+    </div>
+    <div class="values-grid">
+      <article class="value-card" style="background-image:url('https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=900&q=85')">
+        <div><div class="value-number">01 / <span data-i18n="valueTag">PROGRESSION</span></div><h3 data-i18n="value1Title">Technique</h3><p data-i18n="value1Text">Construire des bases solides et développer le jeu avec exigence.</p></div>
+      </article>
+      <article class="value-card" style="background-image:url('https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&fit=crop&w=900&q=85')">
+        <div><div class="value-number">02 / <span data-i18n="valueTag">PROGRESSION</span></div><h3 data-i18n="value2Title">Esprit d'équipe</h3><p data-i18n="value2Text">Grandir ensemble dans le respect, l'entraide et la responsabilité.</p></div>
+      </article>
+      <article class="value-card" style="background-image:url('https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=900&q=85')">
+        <div><div class="value-number">03 / <span data-i18n="valueTag">PROGRESSION</span></div><h3 data-i18n="value3Title">Ambition</h3><p data-i18n="value3Text">Encourager chaque jeune à travailler, progresser et croire en son potentiel.</p></div>
       </article>
     </div>
   </section>
@@ -299,6 +336,16 @@ const translations = {
     consentText:"Je confirme être le parent ou le tuteur légal du jeune joueur et j'accepte l'envoi de ces informations à JR MIROOL GUINÉE via WhatsApp.",
     formButton:"Envoyer la préinscription sur WhatsApp",
     formNote:"WhatsApp s'ouvrira avec un message prérempli. Ce site ne stocke pas les données saisies.",
+    navValues:"Valeurs",
+    valuesTitle:"NOS <span>VALEURS</span>",
+    valuesSubtitle:"Les principes qui guident chaque étape du parcours.",
+    valueTag:"PROGRESSION",
+    value1Title:"Technique",
+    value1Text:"Construire des bases solides et développer le jeu avec exigence.",
+    value2Title:"Esprit d'équipe",
+    value2Text:"Grandir ensemble dans le respect, l'entraide et la responsabilité.",
+    value3Title:"Ambition",
+    value3Text:"Encourager chaque jeune à travailler, progresser et croire en son potentiel.",
   },
   de: {
     navHome:"Startseite",navAbout:"Über uns",navAcademy:"Akademie",navPrograms:"Programme",navContact:"Kontakt",
@@ -330,6 +377,16 @@ const translations = {
     consentText:"Ich bestätige, Elternteil oder gesetzliche/r Vertreter/in des jungen Spielers zu sein und bin mit der Übermittlung dieser Angaben an JR MIROOL GUINÉE über WhatsApp einverstanden.",
     formButton:"Voranmeldung über WhatsApp senden",
     formNote:"WhatsApp öffnet eine vorbereitete Nachricht. Diese Website speichert die eingegebenen Daten nicht.",
+    navValues:"Werte",
+    valuesTitle:"UNSERE <span>WERTE</span>",
+    valuesSubtitle:"Die Grundsätze, die jeden Schritt unseres Weges leiten.",
+    valueTag:"ENTWICKLUNG",
+    value1Title:"Technik",
+    value1Text:"Eine starke Grundlage schaffen und das Spiel gezielt weiterentwickeln.",
+    value2Title:"Teamgeist",
+    value2Text:"Gemeinsam wachsen – mit Respekt, gegenseitiger Hilfe und Verantwortung.",
+    value3Title:"Ehrgeiz",
+    value3Text:"Junge Menschen ermutigen, zu arbeiten, sich zu verbessern und an ihr Potenzial zu glauben.",
   },
   en: {
     navHome:"Home",navAbout:"About",navAcademy:"Academy",navPrograms:"Programs",navContact:"Contact",
@@ -361,6 +418,16 @@ const translations = {
     consentText:"I confirm that I am the young player's parent or legal guardian and agree to send this information to JR MIROOL GUINÉE via WhatsApp.",
     formButton:"Send pre-registration via WhatsApp",
     formNote:"WhatsApp will open with a pre-filled message. This website does not store the submitted details.",
+    navValues:"Values",
+    valuesTitle:"OUR <span>VALUES</span>",
+    valuesSubtitle:"The principles that guide every step of the journey.",
+    valueTag:"PROGRESS",
+    value1Title:"Technique",
+    value1Text:"Build strong foundations and develop the game with purpose.",
+    value2Title:"Team spirit",
+    value2Text:"Grow together through respect, support and responsibility.",
+    value3Title:"Ambition",
+    value3Text:"Encourage every young person to work, improve and believe in their potential.",
   },
   es: {
     navHome:"Inicio",navAbout:"Nosotros",navAcademy:"Academia",navPrograms:"Programas",navContact:"Contacto",
@@ -392,6 +459,16 @@ const translations = {
     consentText:"Confirmo que soy el padre, la madre o el tutor legal del joven jugador y acepto enviar estos datos a JR MIROOL GUINÉE por WhatsApp.",
     formButton:"Enviar preinscripción por WhatsApp",
     formNote:"WhatsApp se abrirá con un mensaje preparado. Este sitio web no guarda los datos enviados.",
+    navValues:"Valores",
+    valuesTitle:"NUESTROS <span>VALORES</span>",
+    valuesSubtitle:"Los principios que guían cada etapa del camino.",
+    valueTag:"PROGRESO",
+    value1Title:"Técnica",
+    value1Text:"Construir bases sólidas y desarrollar el juego con exigencia.",
+    value2Title:"Espíritu de equipo",
+    value2Text:"Crecer juntos con respeto, apoyo y responsabilidad.",
+    value3Title:"Ambición",
+    value3Text:"Animar a cada joven a trabajar, mejorar y confiar en su potencial.",
   },
   ar: {
     navHome:"الرئيسية",navAbout:"من نحن",navAcademy:"الأكاديمية",navPrograms:"البرامج",navContact:"اتصل بنا",
@@ -423,6 +500,16 @@ const translations = {
     consentText:"أؤكد أنني الوالد أو الوصي القانوني للاعب الشاب وأوافق على إرسال هذه المعلومات إلى JR MIROOL GUINÉE عبر واتساب.",
     formButton:"إرسال التسجيل الأولي عبر واتساب",
     formNote:"سيتم فتح واتساب برسالة مُعدة مسبقًا. لا يحتفظ هذا الموقع بالبيانات المُدخلة.",
+    navValues:"قيمنا",
+    valuesTitle:"<span>قيمنا</span>",
+    valuesSubtitle:"المبادئ التي توجه كل خطوة في رحلتنا.",
+    valueTag:"التقدم",
+    value1Title:"المهارة",
+    value1Text:"بناء أساس قوي وتطوير أسلوب اللعب بجدية.",
+    value2Title:"روح الفريق",
+    value2Text:"النمو معًا بالاحترام والتعاون وتحمل المسؤولية.",
+    value3Title:"الطموح",
+    value3Text:"تشجيع كل شاب على العمل والتطور والإيمان بقدراته.",
   }
 };
 
