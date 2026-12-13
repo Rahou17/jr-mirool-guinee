@@ -29,7 +29,8 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
     :focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
     .skip-link { position: fixed; left: 16px; top: 16px; transform: translateY(-160%); background: #fff; color: #171717; padding: 12px 16px; border-radius: 5px; font-weight: bold; z-index: 1000; text-decoration: none; box-shadow: 0 4px 16px rgba(0,0,0,.2); }
-    .skip-link:focus { transform: translateY(0); }\n    .skip-link:focus-visible { outline:3px solid var(--orange); outline-offset:3px; }
+    .skip-link:focus { transform: translateY(0); }
+    .skip-link:focus-visible { outline:3px solid var(--orange); outline-offset:3px; }
     a, button, select, input, textarea { -webkit-tap-highlight-color: transparent; }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -377,7 +378,9 @@
     <a href="#values" data-i18n="navValues">Valeurs</a>
     <a href="#contact" data-i18n="navContact">Contact</a>
   </div>
-  <p><a href="mailto:contact@jrmiroolguinee.com">contact@jrmiroolguinee.com</a></p>\n  <a class="footer-whatsapp" href="https://wa.me/491772249577" target="_blank" rel="noopener">WhatsApp ↗</a>
+  <p><a href="mailto:contact@jrmiroolguinee.com">contact@jrmiroolguinee.com</a></p>
+  <p><a href="/legal.html" data-i18n="legalLink">Mentions légales & confidentialité</a></p>
+  <a class="footer-whatsapp" href="https://wa.me/491772249577" target="_blank" rel="noopener">WhatsApp ↗</a>
   <p class="footer-copy">© <span id="year"></span> JR <span>MIROOL GUINÉE</span>. <span data-i18n="footer">Tous droits réservés.</span></p>
 </footer>
 
@@ -578,7 +581,7 @@ const translations = {
     registerText:"هل ترغب في تسجيل طفلك أو معرفة المزيد عن التسجيل؟ تواصل مع فريقنا.",
     registerButton:"اتصل بنا",contactTitle:'<span>اتصل بنا</span>',
     contactSubtitle:"نحن هنا لمساعدتك.",locationTitle:"الموقع",whatsappTitle:"واتساب",whatsappText:"راسلنا مباشرة عبر واتساب.",emailTitle:"البريد الإلكتروني",emailText:"راسلنا عبر البريد الإلكتروني.",
-    socialTitle:"وسائل التواصل",socialText:"سنضيف روابطنا هنا قريبًا.",footer:"جميع الحقوق محفوظة.",motto:"الانضباط • العمل • التميز",
+    socialTitle:"وسائل التواصل",socialText:"سنضيف روابطنا هنا قريبًا.",legalLink:"المعلومات القانونية والخصوصية",footer:"جميع الحقوق محفوظة.",motto:"الانضباط • العمل • التميز",
     formTitle:"التسجيل الأولي – JR MIROOL GUINÉE",
     guardianLabel:"اسم الوالد / الوصي",
     playerLabel:"اسم اللاعب / اللاعبة",
