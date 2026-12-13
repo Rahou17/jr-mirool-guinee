@@ -243,19 +243,19 @@
     </div>
 
     <div style="max-width:760px;margin:35px auto 0;padding:26px;background:#f7f7f7;border-radius:10px;">
-      <h3 style="color:#F47721;margin-bottom:16px;text-align:center;">Préinscription – JR MIROOL GUINÉE</h3>
+      <h3 style="color:#F47721;margin-bottom:16px;text-align:center;"><span data-i18n="formTitle">Préinscription – JR MIROOL GUINÉE</span></h3>
       <form id="registrationForm">
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;">
-          <label>Nom du parent / tuteur<input name="guardian" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
-          <label>Nom du joueur / de la joueuse<input name="player" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
-          <label>Âge du joueur / de la joueuse<input name="age" type="number" min="4" max="40" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
-          <label>Ville<input name="city" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
-          <label style="grid-column:1/-1;">Téléphone du parent / tuteur<input name="phone" type="tel" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
-          <label style="grid-column:1/-1;">Message (facultatif)<textarea name="message" style="display:block;width:100%;min-height:80px;padding:12px;border:1px solid #ddd;border-radius:5px;"></textarea></label>
+          <label><span data-i18n="guardianLabel">Nom du parent / tuteur</span><input name="guardian" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
+          <label><span data-i18n="playerLabel">Nom du joueur / de la joueuse</span><input name="player" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
+          <label><span data-i18n="ageLabel">Âge du joueur / de la joueuse</span><input name="age" type="number" min="4" max="40" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
+          <label><span data-i18n="cityLabel">Ville</span><input name="city" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
+          <label style="grid-column:1/-1;"><span data-i18n="phoneLabel">Téléphone du parent / tuteur</span><input name="phone" type="tel" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
+          <label style="grid-column:1/-1;"><span data-i18n="messageLabel">Message (facultatif)</span><textarea name="message" style="display:block;width:100%;min-height:80px;padding:12px;border:1px solid #ddd;border-radius:5px;"></textarea></label>
         </div>
-        <label style="display:flex;gap:8px;align-items:flex-start;margin:16px 0;font-size:13px;"><input type="checkbox" required style="margin-top:4px;">Je confirme être le parent ou le tuteur légal du jeune joueur et j'accepte l'envoi de ces informations à JR MIROOL GUINÉE via WhatsApp.</label>
-        <button class="btn" type="submit">Envoyer la préinscription sur WhatsApp</button>
-        <p style="font-size:12px;color:#666;margin-top:10px;">WhatsApp s'ouvrira avec un message prérempli. Ce site ne stocke pas les données saisies.</p>
+        <label style="display:flex;gap:8px;align-items:flex-start;margin:16px 0;font-size:13px;"><input type="checkbox" required style="margin-top:4px;"><span data-i18n="consentText">Je confirme être le parent ou le tuteur légal du jeune joueur et j'accepte l'envoi de ces informations à JR MIROOL GUINÉE via WhatsApp.</span></label>
+        <button class="btn" type="submit" data-i18n="formButton">Envoyer la préinscription sur WhatsApp</button>
+        <p data-i18n="formNote" style="font-size:12px;color:#666;margin-top:10px;">WhatsApp s'ouvrira avec un message prérempli. Ce site ne stocke pas les données saisies.</p>
       </form>
     </div>
   </section>
@@ -289,6 +289,16 @@ const translations = {
     registerButton:"Nous contacter",contactTitle:'CONTACTEZ-<span>NOUS</span>',
     contactSubtitle:"Nous sommes à votre écoute.",locationTitle:"Localisation",emailTitle:"E-mail",
     socialTitle:"Réseaux sociaux",footer:"Tous droits réservés.",motto:"Discipline • Travail • Excellence"
+    formTitle:"Préinscription – JR MIROOL GUINÉE",
+    guardianLabel:"Nom du parent / tuteur",
+    playerLabel:"Nom du joueur / de la joueuse",
+    ageLabel:"Âge du joueur / de la joueuse",
+    cityLabel:"Ville",
+    phoneLabel:"Téléphone du parent / tuteur",
+    messageLabel:"Message (facultatif)",
+    consentText:"Je confirme être le parent ou le tuteur légal du jeune joueur et j'accepte l'envoi de ces informations à JR MIROOL GUINÉE via WhatsApp.",
+    formButton:"Envoyer la préinscription sur WhatsApp",
+    formNote:"WhatsApp s'ouvrira avec un message prérempli. Ce site ne stocke pas les données saisies.",
   },
   de: {
     navHome:"Startseite",navAbout:"Über uns",navAcademy:"Akademie",navPrograms:"Programme",navContact:"Kontakt",
@@ -310,6 +320,16 @@ const translations = {
     registerButton:"Kontakt aufnehmen",contactTitle:'KONTAKTIERE <span>UNS</span>',
     contactSubtitle:"Wir sind gerne für dich da.",locationTitle:"Standort",emailTitle:"E-Mail",
     socialTitle:"Soziale Medien",footer:"Alle Rechte vorbehalten.",motto:"Disziplin • Arbeit • Exzellenz"
+    formTitle:"Voranmeldung – JR MIROOL GUINÉE",
+    guardianLabel:"Name des Elternteils / Erziehungsberechtigten",
+    playerLabel:"Name des Spielers / der Spielerin",
+    ageLabel:"Alter des Spielers / der Spielerin",
+    cityLabel:"Stadt",
+    phoneLabel:"Telefon des Elternteils / Erziehungsberechtigten",
+    messageLabel:"Nachricht (optional)",
+    consentText:"Ich bestätige, Elternteil oder gesetzliche/r Vertreter/in des jungen Spielers zu sein und bin mit der Übermittlung dieser Angaben an JR MIROOL GUINÉE über WhatsApp einverstanden.",
+    formButton:"Voranmeldung über WhatsApp senden",
+    formNote:"WhatsApp öffnet eine vorbereitete Nachricht. Diese Website speichert die eingegebenen Daten nicht.",
   },
   en: {
     navHome:"Home",navAbout:"About",navAcademy:"Academy",navPrograms:"Programs",navContact:"Contact",
@@ -331,6 +351,16 @@ const translations = {
     registerButton:"Contact us",contactTitle:'CONTACT <span>US</span>',
     contactSubtitle:"We are here to help.",locationTitle:"Location",emailTitle:"Email",
     socialTitle:"Social media",footer:"All rights reserved.",motto:"Discipline • Hard Work • Excellence"
+    formTitle:"Pre-registration – JR MIROOL GUINÉE",
+    guardianLabel:"Parent / guardian name",
+    playerLabel:"Player's name",
+    ageLabel:"Player's age",
+    cityLabel:"City",
+    phoneLabel:"Parent / guardian phone",
+    messageLabel:"Message (optional)",
+    consentText:"I confirm that I am the young player's parent or legal guardian and agree to send this information to JR MIROOL GUINÉE via WhatsApp.",
+    formButton:"Send pre-registration via WhatsApp",
+    formNote:"WhatsApp will open with a pre-filled message. This website does not store the submitted details.",
   },
   es: {
     navHome:"Inicio",navAbout:"Nosotros",navAcademy:"Academia",navPrograms:"Programas",navContact:"Contacto",
@@ -352,6 +382,16 @@ const translations = {
     registerButton:"Contáctanos",contactTitle:'CONTÁCTA<span>NOS</span>',
     contactSubtitle:"Estamos aquí para ayudarte.",locationTitle:"Ubicación",emailTitle:"Correo electrónico",
     socialTitle:"Redes sociales",footer:"Todos los derechos reservados.",motto:"Disciplina • Trabajo • Excelencia"
+    formTitle:"Preinscripción – JR MIROOL GUINÉE",
+    guardianLabel:"Nombre del padre / tutor",
+    playerLabel:"Nombre del jugador / jugadora",
+    ageLabel:"Edad del jugador / jugadora",
+    cityLabel:"Ciudad",
+    phoneLabel:"Teléfono del padre / tutor",
+    messageLabel:"Mensaje (opcional)",
+    consentText:"Confirmo que soy el padre, la madre o el tutor legal del joven jugador y acepto enviar estos datos a JR MIROOL GUINÉE por WhatsApp.",
+    formButton:"Enviar preinscripción por WhatsApp",
+    formNote:"WhatsApp se abrirá con un mensaje preparado. Este sitio web no guarda los datos enviados.",
   },
   ar: {
     navHome:"الرئيسية",navAbout:"من نحن",navAcademy:"الأكاديمية",navPrograms:"البرامج",navContact:"اتصل بنا",
@@ -373,6 +413,16 @@ const translations = {
     registerButton:"اتصل بنا",contactTitle:'<span>اتصل بنا</span>',
     contactSubtitle:"نحن هنا لمساعدتك.",locationTitle:"الموقع",emailTitle:"البريد الإلكتروني",
     socialTitle:"وسائل التواصل",footer:"جميع الحقوق محفوظة.",motto:"الانضباط • العمل • التميز"
+    formTitle:"التسجيل الأولي – JR MIROOL GUINÉE",
+    guardianLabel:"اسم الوالد / الوصي",
+    playerLabel:"اسم اللاعب / اللاعبة",
+    ageLabel:"عمر اللاعب / اللاعبة",
+    cityLabel:"المدينة",
+    phoneLabel:"هاتف الوالد / الوصي",
+    messageLabel:"رسالة (اختياري)",
+    consentText:"أؤكد أنني الوالد أو الوصي القانوني للاعب الشاب وأوافق على إرسال هذه المعلومات إلى JR MIROOL GUINÉE عبر واتساب.",
+    formButton:"إرسال التسجيل الأولي عبر واتساب",
+    formNote:"سيتم فتح واتساب برسالة مُعدة مسبقًا. لا يحتفظ هذا الموقع بالبيانات المُدخلة.",
   }
 };
 
