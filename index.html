@@ -614,7 +614,7 @@ document.getElementById("registrationForm").addEventListener("submit", function(
     l[4] + " : " + data.get("city"),
     l[5] + " : " + data.get("phone"),
     l[6] + " : " + (data.get("message") || "-")
-  ].join("\\n");
+  ].join("\n");
   window.open("https://wa.me/491772249577?text=" + encodeURIComponent(message), "_blank", "noopener");
 });
 setLanguage("fr");
