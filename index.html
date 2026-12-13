@@ -241,6 +241,23 @@
         <p>JR MIROOL GUINÉE</p>
       </div>
     </div>
+
+    <div style="max-width:760px;margin:35px auto 0;padding:26px;background:#f7f7f7;border-radius:10px;">
+      <h3 style="color:#F47721;margin-bottom:16px;text-align:center;">Préinscription – JR MIROOL GUINÉE</h3>
+      <form id="registrationForm">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;">
+          <label>Nom du parent / tuteur<input name="guardian" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
+          <label>Nom du joueur / de la joueuse<input name="player" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
+          <label>Âge du joueur / de la joueuse<input name="age" type="number" min="4" max="40" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
+          <label>Ville<input name="city" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
+          <label style="grid-column:1/-1;">Téléphone du parent / tuteur<input name="phone" type="tel" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
+          <label style="grid-column:1/-1;">Message (facultatif)<textarea name="message" style="display:block;width:100%;min-height:80px;padding:12px;border:1px solid #ddd;border-radius:5px;"></textarea></label>
+        </div>
+        <label style="display:flex;gap:8px;align-items:flex-start;margin:16px 0;font-size:13px;"><input type="checkbox" required style="margin-top:4px;">Je confirme être le parent ou le tuteur légal du jeune joueur et j'accepte l'envoi de ces informations à JR MIROOL GUINÉE via WhatsApp.</label>
+        <button class="btn" type="submit">Envoyer la préinscription sur WhatsApp</button>
+        <p style="font-size:12px;color:#666;margin-top:10px;">WhatsApp s'ouvrira avec un message prérempli. Ce site ne stocke pas les données saisies.</p>
+      </form>
+    </div>
   </section>
 </main>
 
@@ -370,6 +387,21 @@ function setLanguage(lang) {
 }
 document.getElementById("language").addEventListener("change", e => setLanguage(e.target.value));
 document.getElementById("year").textContent = new Date().getFullYear();
+
+document.getElementById("registrationForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+  const data = new FormData(this);
+  const message = [
+    "Bonjour JR MIROOL GUINÉE, je souhaite faire une préinscription.",
+    "Parent / tuteur : " + data.get("guardian"),
+    "Joueur / joueuse : " + data.get("player"),
+    "Âge : " + data.get("age"),
+    "Ville : " + data.get("city"),
+    "Téléphone : " + data.get("phone"),
+    "Message : " + (data.get("message") || "Aucun")
+  ].join("\\n");
+  window.open("https://wa.me/491772249577?text=" + encodeURIComponent(message), "_blank", "noopener");
+});
 setLanguage("fr");
 </script>
 </body>
