@@ -597,15 +597,24 @@ document.getElementById("year").textContent = new Date().getFullYear();
 document.getElementById("registrationForm").addEventListener("submit", function(event) {
   event.preventDefault();
   const data = new FormData(this);
+  const lang = document.getElementById("language").value;
+  const labels = {
+    fr: ["Bonjour JR MIROOL GUINÉE, je souhaite faire une préinscription.", "Parent / tuteur", "Joueur / joueuse", "Âge", "Ville", "Téléphone", "Message"],
+    de: ["Hallo JR MIROOL GUINÉE, ich möchte eine Voranmeldung machen.", "Elternteil / Erziehungsberechtigte/r", "Spieler/in", "Alter", "Stadt", "Telefon", "Nachricht"],
+    en: ["Hello JR MIROOL GUINÉE, I would like to submit a pre-registration.", "Parent / guardian", "Player", "Age", "City", "Phone", "Message"],
+    es: ["Hola JR MIROOL GUINÉE, quiero realizar una preinscripción.", "Padre / tutor", "Jugador/a", "Edad", "Ciudad", "Teléfono", "Mensaje"],
+    ar: ["مرحبًا JR MIROOL GUINÉE، أرغب في التسجيل الأولي.", "الوالد / الوصي", "اللاعب / اللاعبة", "العمر", "المدينة", "الهاتف", "الرسالة"]
+  };
+  const l = labels[lang] || labels.fr;
   const message = [
-    "Bonjour JR MIROOL GUINÉE, je souhaite faire une préinscription.",
-    "Parent / tuteur : " + data.get("guardian"),
-    "Joueur / joueuse : " + data.get("player"),
-    "Âge : " + data.get("age"),
-    "Ville : " + data.get("city"),
-    "Téléphone : " + data.get("phone"),
-    "Message : " + (data.get("message") || "Aucun")
-  ].join("\n");
+    l[0],
+    l[1] + " : " + data.get("guardian"),
+    l[2] + " : " + data.get("player"),
+    l[3] + " : " + data.get("age"),
+    l[4] + " : " + data.get("city"),
+    l[5] + " : " + data.get("phone"),
+    l[6] + " : " + (data.get("message") || "-")
+  ].join("\\n");
   window.open("https://wa.me/491772249577?text=" + encodeURIComponent(message), "_blank", "noopener");
 });
 setLanguage("fr");
