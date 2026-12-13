@@ -186,7 +186,7 @@
       nav a { flex: 0 0 auto; font-size: 13px; white-space: nowrap; padding: 5px 0; }
       nav select { flex: 0 0 auto; font-size: 13px; max-width: 112px; }
       body { padding-bottom: 56px; }
-      a[aria-label="Contacter JR MIROOL GUINÉE sur WhatsApp"] { right: 12px !important; bottom: 12px !important; padding: 10px 14px !important; font-size: 13px !important; box-shadow: 0 3px 14px rgba(0,0,0,.22); }
+      a[aria-label="Contacter JR MIROOL GUINÉE par e-mail"] { right: 12px !important; bottom: 12px !important; padding: 10px 14px !important; font-size: 13px !important; box-shadow: 0 3px 14px rgba(0,0,0,.22); }
       body.form-active a[aria-label="Contacter JR MIROOL GUINÉE sur WhatsApp"] { opacity:0; pointer-events:none; }
       a[aria-label="Contacter JR MIROOL GUINÉE sur WhatsApp"] { transition:opacity .18s ease; }
       .hero { min-height: min(650px, 76svh); padding: 58px 7%; background-position: 58% center; }
@@ -360,7 +360,7 @@
         </div>
         <label style="display:flex;gap:8px;align-items:flex-start;margin:16px 0;font-size:13px;"><input type="checkbox" required style="margin-top:4px;"><span data-i18n="consentText">Je confirme être le parent ou le tuteur légal du jeune joueur et j'accepte l'envoi de ces informations à JR MIROOL GUINÉE per E-Mail.</span></label>
         <button class="btn" type="submit" data-i18n="formButton">Envoyer la préinscription par e-mail</button>
-        <p data-i18n="formNote" style="font-size:12px;color:#666;margin-top:10px;">WhatsApp s'ouvrira avec un message prérempli. Ce site ne stocke pas les données saisies.</p>
+        <p data-i18n="formNote" style="font-size:12px;color:#666;margin-top:10px;">Votre application e-mail ouvrira un message prérempli. Ce site n'envoie ni ne stocke vos données.</p>
       </form>
     </div>
   </section>
@@ -415,7 +415,7 @@ const translations = {
     messageLabel:"Message (facultatif)",
     consentText:"Je confirme être le parent ou le tuteur légal du jeune joueur et j'accepte l'envoi de ces informations à JR MIROOL GUINÉE par e-mail.",
     formButton:"Envoyer la préinscription par e-mail",
-    formNote:"En continuant, vos informations seront transmises via WhatsApp. Ce site ne les stocke pas. N'envoyez aucun document d'identité ni information sensible. La politique de confidentialité de WhatsApp s'applique également.",
+    formNote:"Votre application e-mail ouvrira un message prérempli. Ce site n'envoie ni ne stocke vos données. N'envoyez aucun document d'identité ni information sensible.",
     navValues:"Valeurs",
     valuesTitle:"NOS <span>VALEURS</span>",
     valuesSubtitle:"Les principes qui guident chaque étape du parcours.",
@@ -503,7 +503,7 @@ const translations = {
     messageLabel:"Message (optional)",
     consentText:"I confirm that I am the young player's parent or legal guardian and agree to send this information to JR MIROOL GUINÉE par e-mail.",
     formButton:"Send pre-registration by email",
-    formNote:"When you continue, your details are sent to us through WhatsApp. This website does not store them. Do not send identity documents or sensitive information. Your email provider’s privacy policy also applies.",
+    formNote:"Your email application will open a pre-filled message. This website does not send or store your details. Do not send identity documents or sensitive information.",
     navValues:"Values",
     valuesTitle:"OUR <span>VALUES</span>",
     valuesSubtitle:"The principles that guide every step of the journey.",
@@ -545,9 +545,9 @@ const translations = {
     cityLabel:"Ciudad",
     phoneLabel:"Teléfono del padre / tutor",
     messageLabel:"Mensaje (opcional)",
-    consentText:"Confirmo que soy el padre, la madre o el tutor legal del joven jugador y acepto enviar estos datos a JR MIROOL GUINÉE por WhatsApp.",
-    formButton:"Enviar preinscripción por WhatsApp",
-    formNote:"Al continuar, tus datos se enviarán a través de WhatsApp. Este sitio web no los almacena. No envíes documentos de identidad ni información sensible. También se aplica la política de privacidad de WhatsApp.",
+    consentText:"Confirmo que soy el padre, la madre o el tutor legal del joven jugador y acepto preparar un correo electrónico con estos datos para JR MIROOL GUINÉE.",
+    formButton:"Enviar preinscripción por correo electrónico",
+    formNote:"Tu aplicación de correo abrirá un mensaje preparado. Este sitio web no envía ni almacena tus datos. No envíes documentos de identidad ni información sensible.",
     navValues:"Valores",
     valuesTitle:"NUESTROS <span>VALORES</span>",
     valuesSubtitle:"Los principios que guían cada etapa del camino.",
@@ -580,7 +580,7 @@ const translations = {
     registerTitle:'انضم إلى <span>أكاديميتنا</span>',
     registerText:"هل ترغب في تسجيل طفلك أو معرفة المزيد عن التسجيل؟ تواصل مع فريقنا.",
     registerButton:"اتصل بنا",contactTitle:'<span>اتصل بنا</span>',
-    contactSubtitle:"نحن هنا لمساعدتك.",locationTitle:"الموقع",whatsappTitle:"واتساب",whatsappText:"راسلنا مباشرة عبر واتساب.",emailTitle:"البريد الإلكتروني",emailText:"راسلنا عبر البريد الإلكتروني.",
+    contactSubtitle:"نحن هنا لمساعدتك.",locationTitle:"الموقع",whatsappTitle:"البريد الإلكتروني",whatsappText:"تواصل معنا عبر البريد الإلكتروني.",emailTitle:"البريد الإلكتروني",emailText:"راسلنا عبر البريد الإلكتروني.",
     socialTitle:"وسائل التواصل",socialText:"سنضيف روابطنا هنا قريبًا.",legalLink:"المعلومات القانونية والخصوصية",footer:"جميع الحقوق محفوظة.",motto:"الانضباط • العمل • التميز",
     formTitle:"التسجيل الأولي – JR MIROOL GUINÉE",
     guardianLabel:"اسم الوالد / الوصي",
@@ -589,9 +589,9 @@ const translations = {
     cityLabel:"المدينة",
     phoneLabel:"هاتف الوالد / الوصي",
     messageLabel:"رسالة (اختياري)",
-    consentText:"أؤكد أنني الوالد أو الوصي القانوني للاعب الشاب وأوافق على إرسال هذه المعلومات إلى JR MIROOL GUINÉE عبر واتساب.",
-    formButton:"إرسال التسجيل الأولي عبر واتساب",
-    formNote:"عند المتابعة، ستُرسل بياناتك إلينا عبر واتساب. هذا الموقع لا يخزن البيانات. لا ترسل وثائق الهوية أو معلومات حساسة. وتسري أيضًا سياسة الخصوصية الخاصة بواتساب.",
+    consentText:"أؤكد أنني الوالد أو الوصي القانوني للاعب الشاب وأوافق على إعداد رسالة بريد إلكتروني بهذه المعلومات إلى JR MIROOL GUINÉE.",
+    formButton:"إرسال التسجيل الأولي عبر البريد الإلكتروني",
+    formNote:"سيفتح تطبيق البريد الإلكتروني رسالة مُعدة مسبقًا. لا يرسل هذا الموقع بياناتك ولا يخزنها. لا ترسل وثائق الهوية أو معلومات حساسة.",
     navValues:"قيمنا",
     valuesTitle:"<span>قيمنا</span>",
     valuesSubtitle:"المبادئ التي توجه كل خطوة في رحلتنا.",
