@@ -337,11 +337,11 @@
       <h3 style="color:#F47721;margin-bottom:16px;text-align:center;"><span data-i18n="formTitle">Préinscription – JR MIROOL GUINÉE</span></h3>
       <form id="registrationForm">
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;">
-          <label><span data-i18n="guardianLabel">Nom du parent / tuteur</span><input name="guardian" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
-          <label><span data-i18n="playerLabel">Nom du joueur / de la joueuse</span><input name="player" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
-          <label><span data-i18n="ageLabel">Âge du joueur / de la joueuse</span><input name="age" type="number" min="4" max="40" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
-          <label><span data-i18n="cityLabel">Ville</span><input name="city" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
-          <label style="grid-column:1/-1;"><span data-i18n="phoneLabel">Téléphone du parent / tuteur</span><input name="phone" type="tel" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
+          <label><span data-i18n="guardianLabel">Nom du parent / tuteur</span><input name="guardian" autocomplete="name" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
+          <label><span data-i18n="playerLabel">Nom du joueur / de la joueuse</span><input name="player" autocomplete="off" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
+          <label><span data-i18n="ageLabel">Âge du joueur / de la joueuse</span><input name="age" type="number" inputmode="numeric" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
+          <label><span data-i18n="cityLabel">Ville</span><input name="city" autocomplete="address-level2" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
+          <label style="grid-column:1/-1;"><span data-i18n="phoneLabel">Téléphone du parent / tuteur</span><input name="phone" type="tel" autocomplete="tel" required style="display:block;width:100%;padding:12px;border:1px solid #ddd;border-radius:5px;"></label>
           <label style="grid-column:1/-1;"><span data-i18n="messageLabel">Message (facultatif)</span><textarea name="message" style="display:block;width:100%;min-height:80px;padding:12px;border:1px solid #ddd;border-radius:5px;"></textarea></label>
         </div>
         <label style="display:flex;gap:8px;align-items:flex-start;margin:16px 0;font-size:13px;"><input type="checkbox" required style="margin-top:4px;"><span data-i18n="consentText">Je confirme être le parent ou le tuteur légal du jeune joueur et j'accepte l'envoi de ces informations à JR MIROOL GUINÉE via WhatsApp.</span></label>
