@@ -137,11 +137,33 @@
     footer span { color: var(--orange); }
     [dir="rtl"] { text-align: right; }
     [dir="rtl"] nav { flex-direction: row-reverse; }
+    @media(max-width: 900px) {
+      header { padding: 14px 5%; gap: 12px; }
+      nav { gap: 13px; }
+      nav a { font-size: 13px; }
+      .logo { font-size: 21px; }
+    }
     @media(max-width: 700px) {
-      header { justify-content: center; }
-      nav { justify-content: center; gap: 12px; }
-      .hero { min-height: 480px; }
-      section { padding: 55px 6%; }
+      header { position: sticky; top: 0; justify-content: center; padding: 12px 4%; gap: 9px; }
+      .logo { width: 100%; text-align: center; font-size: 21px; }
+      nav { width: 100%; justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden; gap: 16px; padding: 3px 2px 8px; scrollbar-width: thin; }
+      nav a { flex: 0 0 auto; font-size: 13px; white-space: nowrap; padding: 5px 0; }
+      nav select { flex: 0 0 auto; font-size: 13px; }
+      .hero { min-height: 500px; padding: 58px 7%; background-position: 58% center; }
+      .hero h1 { font-size: clamp(35px, 10vw, 52px); }
+      .hero p { font-size: 16px; }
+      section { padding: 52px 6%; }
+      .section-title { margin-bottom: 28px; }
+      .section-title h2 { font-size: clamp(26px, 7vw, 32px); line-height: 1.15; }
+      .values-grid, .cards, .contact-grid { grid-template-columns: 1fr; }
+      .value-card { min-height: 245px; }
+      .about-content { font-size: 16px; }
+      .contact-box { padding: 22px 18px; }
+    }
+    @media(max-width: 380px) {
+      .logo { font-size: 19px; }
+      nav { gap: 13px; }
+      .hero { min-height: 450px; }
     }
   </style>
 </head>
