@@ -4,7 +4,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="JR MIROOL GUINÉE - Football Academy. Formation, discipline, talent et avenir.">
+  <meta name="description" content="JR MIROOL GUINÉE – académie de football dédiée à la formation, à la discipline, au talent et à l'avenir des jeunes joueurs.">
+  <meta name="theme-color" content="#F47721">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://jrmiroolguinee.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="JR MIROOL GUINÉE">
+  <meta property="og:title" content="JR MIROOL GUINÉE | Football Academy">
+  <meta property="og:description" content="Former les talents d'aujourd'hui. Construire les champions de demain.">
+  <meta property="og:url" content="https://jrmiroolguinee.com/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="JR MIROOL GUINÉE | Football Academy">
+  <meta name="twitter:description" content="Formation, discipline, talent et avenir.">
   <title>JR MIROOL GUINÉE | Football Academy</title>
   <style>
     :root {
@@ -14,6 +25,12 @@
       --light: #f7f7f7;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    :focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+    a, button, select, input, textarea { -webkit-tap-highlight-color: transparent; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    }
     html { scroll-behavior: smooth; }
     body {
       font-family: Arial, sans-serif;
@@ -169,9 +186,10 @@
 </head>
 <body>
 
+<a href="#home" class="skip-link" style="position:absolute;left:-9999px;top:auto;background:#fff;color:#171717;padding:10px;z-index:100;">Skip to content</a>
 <header>
   <div class="logo">JR <span>MIROOL</span> GUINÉE</div>
-  <nav>
+  <nav aria-label="Main navigation">
     <a href="#home" data-i18n="navHome">Accueil</a>
     <a href="#about" data-i18n="navAbout">À propos</a>
     <a href="#academy" data-i18n="navAcademy">Académie</a>
@@ -188,7 +206,7 @@
   </nav>
 </header>
 
-<main>
+<main id="main-content">
   <section class="hero" id="home">
     <div class="hero-content">
       <h1 data-i18n="heroTitle">LE FUTUR DU FOOTBALL <span>COMMENCE ICI</span></h1>
