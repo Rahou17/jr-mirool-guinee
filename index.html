@@ -177,7 +177,7 @@
       nav select { flex: 0 0 auto; font-size: 13px; }
       body { padding-bottom: 56px; }
       a[aria-label="Contacter JR MIROOL GUINÉE sur WhatsApp"] { right: 12px !important; bottom: 12px !important; padding: 10px 14px !important; font-size: 13px !important; box-shadow: 0 3px 14px rgba(0,0,0,.22); }
-      #registrationForm:focus-within ~ a[aria-label="Contacter JR MIROOL GUINÉE sur WhatsApp"] { opacity:0; pointer-events:none; }
+      body.form-active a[aria-label="Contacter JR MIROOL GUINÉE sur WhatsApp"] { opacity:0; pointer-events:none; }
       a[aria-label="Contacter JR MIROOL GUINÉE sur WhatsApp"] { transition:opacity .18s ease; }
       .hero { min-height: 500px; padding: 58px 7%; background-position: 58% center; }
       .hero h1 { font-size: clamp(35px, 10vw, 52px); }
@@ -598,7 +598,14 @@ function setLanguage(lang) {
 document.getElementById("language").addEventListener("change", e => setLanguage(e.target.value));
 document.getElementById("year").textContent = new Date().getFullYear();
 
-document.getElementById("registrationForm").addEventListener("submit", function(event) {
+const registrationForm = document.getElementById("registrationForm");
+registrationForm.addEventListener("focusin", () => document.body.classList.add("form-active"));
+registrationForm.addEventListener("focusout", () => {
+  setTimeout(() => {
+    if (!registrationForm.contains(document.activeElement)) document.body.classList.remove("form-active");
+  }, 0);
+});
+registrationForm.addEventListener("submit", function(event) {
   event.preventDefault();
   const data = new FormData(this);
   const lang = document.getElementById("language").value;
