@@ -147,6 +147,13 @@
       text-align: center;
     }
     .contact-box h3 { color: var(--orange); margin-bottom: 8px; }
+    .contact-link { display:block; transition:transform .2s ease, box-shadow .2s ease; }
+    .contact-link:hover { transform:translateY(-3px); box-shadow:0 8px 22px rgba(0,0,0,.1); }
+    #registrationForm { width:100%; }
+    #registrationForm label { min-width:0; }
+    #registrationForm input:not([type="checkbox"]), #registrationForm textarea { width:100%; max-width:100%; min-width:0; font:inherit; }
+    #registrationForm input:focus, #registrationForm textarea:focus { outline:3px solid rgba(244,119,33,.35); border-color:var(--orange); }
+    #registrationForm button { min-height:48px; }
     footer {
       background: #101010;
       color: white;
@@ -178,6 +185,11 @@
       .value-card { min-height: 245px; }
       .about-content { font-size: 16px; }
       .contact-box { padding: 22px 18px; }
+      #contact > div[style*="max-width:760px"] { padding:20px 16px !important; margin-top:26px !important; }
+      #registrationForm > div { grid-template-columns:1fr !important; }
+      #registrationForm label[style*="grid-column"] { grid-column:1 !important; }
+      #registrationForm button { width:100%; white-space:normal; line-height:1.35; }
+      #registrationForm label { font-size:14px; }
     }
     @media(max-width: 380px) {
       .logo { font-size: 19px; }
