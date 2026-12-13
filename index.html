@@ -449,7 +449,7 @@ document.getElementById("registrationForm").addEventListener("submit", function(
     "Ville : " + data.get("city"),
     "Téléphone : " + data.get("phone"),
     "Message : " + (data.get("message") || "Aucun")
-  ].join("\\n");
+  ].join("\n");
   window.open("https://wa.me/491772249577?text=" + encodeURIComponent(message), "_blank", "noopener");
 });
 setLanguage("fr");
